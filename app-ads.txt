@@ -146,7 +146,7 @@ ads.vk.com, 18644219, RESELLER
 adsinteractive.com, 39993, RESELLER
 adsinteractive.com,69996,RESELLER
 adsinteractive.com,814370,RESELLER
-adsphere360.com, 1042770, RESELLER,
+adsphere360.com, 1042770, RESELLER
 adswizz.com, 561, RESELLER
 adswizz.com, entravision, RESELLER
 adsyield.com, 1069, RESELLER
