@@ -2576,3 +2576,15 @@ bidease.com, bidease_seller_49, RESELLER
 bold-win.com, 1145, RESELLER, 71746737d0bab951
 spinx.biz, 1373698890, RESELLER
 orbrx.ai, 8000869124, RESELLER
+bidease.com, bidease_seller_26, RESELLER
+bigo.sg,y0hkbizzwn,DIRECT
+bigo.sg,y0hkbizzwn,RESELLER
+start.io, 178127827, RESELLER
+outbrain.com, 00dbc7a68d0cd51d55ac0aa9e1918c9a34, RESELLER
+nexxen.com, 2464975885, RESELLER
+pubnative.net, 1008770, RESELLER, d641df8625486a7b
+advlion.com, 3144, RESELLER
+admatic.de, ade-pub-1044423220, RESELLER, uufps1dh5stc6euk
+152media.info, 152M491, RESELLER
+adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
+axonix.com, 59204, RESELLER
